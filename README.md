@@ -39,7 +39,7 @@ To set up the project locally, follow these steps:
 
 1. Clone the repository using GitHub Desktop or Git Bash:
    ```bash
-   git clone https://github.com/SartHak-0-Sach/URL-shortening-API_frontend_project.git
+   git clone https://github.com/Sumit-Kushwaha62/Shortify_frontend.git
    ```
 2. Open the project folder in your code editor.
 3. Run the project using a live server extension or deploy it using Netlify, Vercel, or another web hosting and deployment service.
@@ -51,8 +51,8 @@ To set up the project locally, follow these steps:
 
 ## Author
 
-<b><strong>Sarthak Sachdev</strong></b>
-- Website - [Sumit-Kushwaha](https://itsmesarthak.netlify.app/)
-- Live Site URL - [Live Site](https://url-shortening-frontend.netlify.app/)
-- LinkedIn - [Sumit Kushwaha](https://url-shortening-frontend.netlify.app/)
+<b><strong>Sumit Kushwaha</strong></b>
+- Website - [Sumit-Kushwaha](https://sumit-kushwaha.vercel.app/)
+- Live Site URL - [Live Site](https://shortify-frontend-sigma.vercel.app/)
+- LinkedIn - [Sumit Kushwaha](https://www.linkedin.com/in/sumit-kushwaha-83b608357/)
 
